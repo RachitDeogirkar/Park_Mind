@@ -105,7 +105,8 @@ Park_Mind/
 │   │   └── main.py             # FastAPI entrypoint
 │   ├── tests/                  # Automated pytest suites (22 tests)
 │   └── requirements.txt
-├── docs/                       # Documentation & optional README screenshots
+├── docs/                       # Documentation notes
+├── Screenshots/                # Application screenshots rendered in README
 ├── docker-compose.yml          # MySQL 8.0 + FastAPI orchestration
 ├── .env.example                # Environment variable template
 └── README.md
@@ -205,17 +206,13 @@ npm run build
 
 ---
 
-## Screenshots *(Add yours in `docs/screenshots/`)*
+## Screenshots
 
-Once you capture screenshots of the live UI, place them in `docs/screenshots/` and uncomment the blocks below:
+### Driver Sign-In & Pilot Corridors
+![Driver Sign-In](Screenshots/Screenshot%202026-12-16%20184400.png)
 
-```markdown
-### Driver Interactive Map & Route Guidance
-![Driver Map](docs/screenshots/driver-map.png)
+### Driver Interactive Map & Live Availability
+![Driver Interactive Map](Screenshots/Screenshot%202026-12-16%20184107.png)
 
-### Municipal Admin Overview & Governance
-![Admin Overview](docs/screenshots/admin-overview.png)
-
-### ML Prediction Evaluation (Random Forest vs Baseline)
-![ML Predictions](docs/screenshots/ml-predictions.png)
-```
+### Municipal Operations Overview & Governance
+![Admin Overview](Screenshots/Screenshot%202026-12-16%20184132.png)
