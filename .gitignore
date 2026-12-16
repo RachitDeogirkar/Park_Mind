@@ -1,0 +1,18 @@
+# Environment & secrets
+.env
+backend/secrets/
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.db
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# ML artifacts
+backend/app/ml/artifacts/*.joblib
