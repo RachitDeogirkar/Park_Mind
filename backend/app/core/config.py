@@ -26,6 +26,7 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 720
 
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
+    CORS_ORIGIN_REGEX: str = r"^https://.*\.vercel\.app$"
 
     DATABASE_URL: str = (
         "mysql+pymysql://parkmind_user:parkmind_pass@localhost:3306/parkmind_db"
